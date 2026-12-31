@@ -18,6 +18,8 @@
 - [Changer de téléphone](#changer-de-téléphone)
 - [Désinstaller](#désinstaller)
 
+> Vérifie aussi que tu as le bon compteur : [les deux compteurs du Tiguan](../README.md).
+
 ## Trouver ta version
 
 1. Mets le contact et allume l'autoradio.

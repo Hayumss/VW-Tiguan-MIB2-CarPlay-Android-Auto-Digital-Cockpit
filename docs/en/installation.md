@@ -18,6 +18,8 @@
 - [Change the phone](#change-the-phone)
 - [Uninstall](#uninstall)
 
+> Also check that you have the right cockpit: [the two Tiguan cockpits](../../README.en.md).
+
 ## Find your version
 
 1. Turn the ignition and the radio on.

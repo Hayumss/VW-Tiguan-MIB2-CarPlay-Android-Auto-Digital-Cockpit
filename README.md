@@ -17,7 +17,14 @@
 > **Version d'essai : pas encore testée dans un Tiguan.** Elle est testée sur PC seulement. Installe-la à l'arrêt. Le premier démarrage est un essai : si quelque chose ne va pas, redémarre sans la rendre définitive et l'autoradio doit revenir comme avant.
 
 > [!IMPORTANT]
-> **Ce n'est pas la version de la Polo.** N'installe pas le fichier Polo dans un Tiguan : l'affichage passerait derrière les ronds. Pour la Polo, c'est [ici](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit).
+> **Regarde d'abord ton compteur : il en existe deux sur le Tiguan.** L'année ne suffit pas pour savoir.
+>
+> | Où sont les jauges de température et d'essence ? | Ton compteur | La version à prendre |
+> |---|---|---|
+> | **Dans les deux ronds** | 12,3 pouces, les ronds restent toujours affichés | **Celle de cette page** |
+> | **En barres, à gauche et à droite, hors de l'écran** | Le même que la Polo | **[La version Polo](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit)** (pas encore testée dans un Tiguan) |
+>
+> Avec la mauvaise version, l'affichage est mal placé.
 
 <p align="center"><sub>Images faites sur PC avec le vrai affichage de RQL, dans un compteur dessiné. La carte et les valeurs sont inventées.</sub></p>
 
@@ -26,7 +33,7 @@
 | | Il te faut |
 |---|---|
 | **Voiture** | VW Tiguan d'avant le restylage, environ 2016 à 2020 |
-| **Compteur** | Compteur numérique 12,3 pouces (Active Info Display), avec ses deux ronds |
+| **Compteur** | Compteur numérique 12,3 pouces (Active Info Display), avec les jauges de température et d'essence dans les deux ronds |
 | **Écran central** | 8 pouces |
 | **Autoradio** | MIB2 Standard (Technisat), version `P0478T` ou `P0480T` |
 | **Navigation** | **Navigation d'origine Volkswagen, obligatoire** |

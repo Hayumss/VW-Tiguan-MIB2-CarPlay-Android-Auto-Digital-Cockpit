@@ -17,7 +17,14 @@
 > **Test version: not tried in a Tiguan yet.** It has only been tested on a PC. Install it while parked. The first start is a trial: if something is wrong, restart without making it permanent and the radio should go back to stock.
 
 > [!IMPORTANT]
-> **This is not the Polo version.** Do not install the Polo file in a Tiguan: the display would end up behind the dials. The Polo version is [here](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/blob/main/README.en.md).
+> **Check your cockpit first: the Tiguan came with two different ones.** The year alone is not enough to tell.
+>
+> | Where are the temperature and fuel gauges? | Your cockpit | The version to use |
+> |---|---|---|
+> | **Inside the two dials** | 12.3-inch, the dials are always shown | **The one on this page** |
+> | **As bars on the left and right, outside the screen** | The same as the Polo | **[The Polo version](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/blob/main/README.en.md)** (not tested in a Tiguan yet) |
+>
+> With the wrong version, the display is badly placed.
 
 <p align="center"><sub>Pictures made on a PC with RQL's real display code, inside a drawn cockpit. The map and the figures are made up.</sub></p>
 
@@ -26,7 +33,7 @@
 | | You need |
 |---|---|
 | **Car** | Pre-facelift VW Tiguan, roughly 2016 to 2020 |
-| **Cockpit** | 12.3-inch digital cockpit (Active Info Display), with its two dials |
+| **Cockpit** | 12.3-inch digital cockpit (Active Info Display), with the temperature and fuel gauges inside the two dials |
 | **Centre screen** | 8 inches |
 | **Radio** | MIB2 Standard (Technisat), version `P0478T` or `P0480T` |
 | **Navigation** | **Original Volkswagen navigation, required** |
