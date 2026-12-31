@@ -6,8 +6,15 @@
 
 <p align="center"><img src="images/quotidien.png" alt="La carte du téléphone entre les deux ronds du compteur" width="100%"></p>
 
+<p align="center">
+  <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-carte-SD-2.0-TEST.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20RQL%20Tiguan%202.0%20(essai)-1F6FEB?style=for-the-badge" alt="Télécharger RQL Tiguan 2.0 (essai)"></a>
+  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<p align="center"><b><a href="docs/installation.md">Installation</a> · <a href="docs/depannage.md">Dépannage</a></b></p>
+
 > [!WARNING]
-> **En préparation : pas encore testé dans un Tiguan.** Il n'y a donc rien à télécharger pour le moment. Le fichier arrivera ici dès qu'un premier essai en voiture sera bon.
+> **Version d'essai : pas encore testée dans un Tiguan.** Elle est testée sur PC seulement. Installe-la à l'arrêt. Le premier démarrage est un essai : si quelque chose ne va pas, redémarre sans la rendre définitive et l'autoradio doit revenir comme avant.
 
 > [!IMPORTANT]
 > **Ce n'est pas la version de la Polo.** N'installe pas le fichier Polo dans un Tiguan : l'affichage passerait derrière les ronds. Pour la Polo, c'est [ici](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit).
@@ -24,6 +31,8 @@
 | **Autoradio** | MIB2 Standard (Technisat), version `P0478T` ou `P0480T` |
 | **Navigation** | **Navigation d'origine Volkswagen, obligatoire** |
 | **Téléphone** | iPhone (CarPlay) ou Android (Android Auto), avec un câble USB |
+| **Carte SD** | 32 Go maximum, FAT32, vide |
+| **La première fois** | VCDS, son câble et un PC, pour activer le Green Menu |
 
 **Pas compatible :** MIB3, MIB2 High (écran 9,2 pouces), autoradios Delphi (version qui finit par `D`), compteur à aiguilles.
 
@@ -34,7 +43,7 @@
 3. Ouvre **Versions du logiciel**.
 4. Regarde la fin de la ligne qui commence par `MST2_`. Exemple : `MST2_EU_VW_ZR_P0480T`.
 
-## Ce qui est prévu
+## Ce que RQL affiche
 
 Sur ce compteur, les deux ronds restent toujours affichés. Tout est donc placé entre eux, en gros. Le régime et la vitesse ne sont pas répétés : ils sont déjà dans les ronds.
 
@@ -70,8 +79,8 @@ Sur ce compteur, les deux ronds restent toujours affichés. Tout est donc placé
 
 - [x] Affichages dessinés pour le compteur à deux ronds
 - [x] Testé sur PC
+- [x] Version d'essai à télécharger
 - [ ] Premier essai dans un Tiguan
-- [ ] Téléchargement
 
 Je n'ai pas ce compteur : je roule en Polo. Tu as cette voiture et tu veux aider ? Viens sur **[Discord](https://discord.gg/gAr964KJsX)** avec ta version et une photo de ton compteur.
 

@@ -6,8 +6,15 @@
 
 <p align="center"><img src="images/en/daily.png" alt="The phone's map between the two dials" width="100%"></p>
 
+<p align="center">
+  <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-SD-card-2.0-TEST-EN.zip"><img src="https://img.shields.io/badge/Download%20RQL%20Tiguan%202.0%20(test)-1F6FEB?style=for-the-badge" alt="Download RQL Tiguan 2.0 (test)"></a>
+  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<p align="center"><b><a href="docs/en/installation.md">Installation</a> · <a href="docs/en/troubleshooting.md">Troubleshooting</a></b></p>
+
 > [!WARNING]
-> **Work in progress: not tested in a Tiguan yet.** So there is nothing to download for now. The file will be added here once a first test in a car goes well.
+> **Test version: not tried in a Tiguan yet.** It has only been tested on a PC. Install it while parked. The first start is a trial: if something is wrong, restart without making it permanent and the radio should go back to stock.
 
 > [!IMPORTANT]
 > **This is not the Polo version.** Do not install the Polo file in a Tiguan: the display would end up behind the dials. The Polo version is [here](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit/blob/main/README.en.md).
@@ -24,6 +31,8 @@
 | **Radio** | MIB2 Standard (Technisat), version `P0478T` or `P0480T` |
 | **Navigation** | **Original Volkswagen navigation, required** |
 | **Phone** | iPhone (CarPlay) or Android (Android Auto), with a USB cable |
+| **SD card** | 32 GB at most, FAT32, empty |
+| **First time only** | VCDS, its cable and a PC, to turn on the Green Menu |
 
 **Not compatible:** MIB3, MIB2 High (9.2-inch screen), Delphi radios (version ending in `D`), analogue dials.
 
@@ -34,7 +43,7 @@
 3. Open **Software versions**.
 4. Look at the end of the line starting with `MST2_`, for example `MST2_EU_VW_ZR_P0480T`.
 
-## What is planned
+## What RQL shows
 
 On this cockpit the two dials are always shown. So everything sits between them, in large type. Revs and speed are not repeated: the dials already show them.
 
@@ -70,8 +79,8 @@ On this cockpit the two dials are always shown. So everything sits between them,
 
 - [x] Displays drawn for the two-dial cockpit
 - [x] Tested on a PC
+- [x] Test version to download
 - [ ] First test in a Tiguan
-- [ ] Download
 
 I don't have this cockpit: I drive a Polo. You have this car and want to help? Come to **[Discord](https://discord.gg/gAr964KJsX)** with your version and a photo of your cockpit.
 
