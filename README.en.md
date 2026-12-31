@@ -8,11 +8,12 @@
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="520"></a>
+  <br><br>
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/en/discord.png" alt="A question or a problem? Come to Discord" width="520"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-SD-card-2.0-TEST-EN.zip"><img src="https://img.shields.io/badge/Download%20RQL%20Tiguan%202.0%20(test)-1F6FEB?style=for-the-badge" alt="Download RQL Tiguan 2.0 (test)"></a>
-  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center"><b><a href="docs/en/installation.md">Installation</a> · <a href="docs/en/troubleshooting.md">Troubleshooting</a></b></p>
@@ -42,6 +43,14 @@ I ask for nothing in return. But if you like the project, a small donation reall
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="400"></a>
+</p>
+
+## A question, a problem?
+
+**Come to Discord.** That's where I answer and help. Tell me your car, your radio version and what you see, with a photo if you can.
+
+<p align="center">
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/en/discord.png" alt="A question or a problem? Come to Discord" width="400"></a>
 </p>
 
 ## Which car

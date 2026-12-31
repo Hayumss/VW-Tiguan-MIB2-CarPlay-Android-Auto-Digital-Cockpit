@@ -8,11 +8,12 @@
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="520"></a>
+  <br><br>
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/discord.png" alt="Une question, un problème ? Viens sur le Discord" width="520"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-carte-SD-2.0-TEST.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20RQL%20Tiguan%202.0%20(essai)-1F6FEB?style=for-the-badge" alt="Télécharger RQL Tiguan 2.0 (essai)"></a>
-  <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center"><b><a href="docs/installation.md">Installation</a> · <a href="docs/depannage.md">Dépannage</a></b></p>
@@ -42,6 +43,14 @@ Je ne demande rien en échange. Mais si le projet te plaît, un petit don me tou
 
 <p align="center">
   <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
+</p>
+
+## Une question, un problème ?
+
+**Viens sur le Discord.** C'est là que je réponds et que j'aide. Dis ta voiture, la version de ton autoradio et ce que tu vois, avec une photo si tu peux.
+
+<p align="center">
+  <a href="https://discord.gg/gAr964KJsX"><img src="images/discord.png" alt="Une question, un problème ? Viens sur le Discord" width="400"></a>
 </p>
 
 ## Pour quelle voiture
