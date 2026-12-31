@@ -1,0 +1,84 @@
+<p align="right"><b>Français</b> · <a href="README.en.md">English</a></p>
+
+<h1 align="center">Navigation CarPlay et Android Auto<br>sur le compteur numérique du VW Tiguan (2016-2020)</h1>
+
+<p align="center"><b>Pour le Tiguan d'avant le restylage, MIB2 Standard, écran central 8 pouces</b><br>La carte du téléphone entre les deux ronds, avec les infos moteur, les chronos et un menu tactile</p>
+
+<p align="center"><img src="images/quotidien.png" alt="La carte du téléphone entre les deux ronds du compteur" width="100%"></p>
+
+> [!WARNING]
+> **En préparation : pas encore testé dans un Tiguan.** Il n'y a donc rien à télécharger pour le moment. Le fichier arrivera ici dès qu'un premier essai en voiture sera bon.
+
+> [!IMPORTANT]
+> **Ce n'est pas la version de la Polo.** N'installe pas le fichier Polo dans un Tiguan : l'affichage passerait derrière les ronds. Pour la Polo, c'est [ici](https://github.com/Hayumss/VW-Polo-CarPlay-Navigation-Cluster-Virtual-Cockpit).
+
+<p align="center"><sub>Images faites sur PC avec le vrai affichage de RQL, dans un compteur dessiné. La carte et les valeurs sont inventées.</sub></p>
+
+## Pour quelle voiture
+
+| | Il te faut |
+|---|---|
+| **Voiture** | VW Tiguan d'avant le restylage, environ 2016 à 2020 |
+| **Compteur** | Compteur numérique 12,3 pouces (Active Info Display), avec ses deux ronds |
+| **Écran central** | 8 pouces |
+| **Autoradio** | MIB2 Standard (Technisat), version `P0478T` ou `P0480T` |
+| **Navigation** | **Navigation d'origine Volkswagen, obligatoire** |
+| **Téléphone** | iPhone (CarPlay) ou Android (Android Auto), avec un câble USB |
+
+**Pas compatible :** MIB3, MIB2 High (écran 9,2 pouces), autoradios Delphi (version qui finit par `D`), compteur à aiguilles.
+
+### Trouver ta version
+
+1. Mets le contact et allume l'autoradio.
+2. Garde **MENU** appuyé 10 à 20 secondes, jusqu'à un nouveau menu.
+3. Ouvre **Versions du logiciel**.
+4. Regarde la fin de la ligne qui commence par `MST2_`. Exemple : `MST2_EU_VW_ZR_P0480T`.
+
+## Ce qui est prévu
+
+Sur ce compteur, les deux ronds restent toujours affichés. Tout est donc placé entre eux, en gros. Le régime et la vitesse ne sont pas répétés : ils sont déjà dans les ronds.
+
+**Flèches de direction**, avec Plans et Google Maps
+
+<img src="images/fleches.png" alt="Flèche avant un virage" width="100%">
+
+**Run : puissance et chronos**
+
+<img src="images/run.png" alt="Mode Run" width="100%">
+
+<img src="images/courbe.png" alt="Courbe de puissance" width="100%">
+
+**Circuit : rapport et chronos**
+
+<img src="images/circuit.png" alt="Mode Circuit" width="100%">
+
+<details>
+<summary><b>Alertes, musique et résumé du trajet</b></summary>
+<br>
+
+<img src="images/alerte-boite.png" alt="Alerte boîte chaude" width="100%">
+
+<img src="images/alerte-turbo.png" alt="Alerte turbo chaud" width="100%">
+
+<img src="images/musique.png" alt="Le titre s'affiche quand la musique change" width="100%">
+
+<img src="images/resume.png" alt="Résumé du trajet" width="100%">
+
+</details>
+
+## Où ça en est
+
+- [x] Affichages dessinés pour le compteur à deux ronds
+- [x] Testé sur PC
+- [ ] Premier essai dans un Tiguan
+- [ ] Téléchargement
+
+Je n'ai pas ce compteur : je roule en Polo. Tu as cette voiture et tu veux aider ? Viens sur **[Discord](https://discord.gg/gAr964KJsX)** avec ta version et une photo de ton compteur.
+
+## Soutiens le projet
+
+RQL est gratuit, sans pub, et fait par une seule personne. Si le projet te plaît, un petit don me touche vraiment et m'aide à continuer.
+
+<p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
+</p>
