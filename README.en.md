@@ -7,6 +7,10 @@
 <p align="center"><img src="images/en/daily.png" alt="The phone's map between the two dials" width="100%"></p>
 
 <p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="520"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-SD-card-2.0-TEST-EN.zip"><img src="https://img.shields.io/badge/Download%20RQL%20Tiguan%202.0%20(test)-1F6FEB?style=for-the-badge" alt="Download RQL Tiguan 2.0 (test)"></a>
   <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
@@ -27,6 +31,18 @@
 > With the wrong version, the display is badly placed.
 
 <p align="center"><sub>Pictures made on a PC with RQL's real display code, inside a drawn cockpit. The map and the figures are made up.</sub></p>
+
+## Support the project
+
+There is no company behind RQL. **Just one enthusiast and a Polo.**
+
+I adapt RQL to other cars in my free time, and I give it to everyone: **no ads, no subscription, nothing locked.**
+
+I ask for nothing in return. But if you like the project, a small donation really touches me and helps me keep going. **Every donation counts.**
+
+<p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="400"></a>
+</p>
 
 ## Which car
 
@@ -90,11 +106,3 @@ On this cockpit the two dials are always shown. So everything sits between them,
 - [ ] First test in a Tiguan
 
 I don't have this cockpit: I drive a Polo. You have this car and want to help? Come to **[Discord](https://discord.gg/gAr964KJsX)** with your version and a photo of your cockpit.
-
-## Support the project
-
-RQL is free, without ads, and made by one person. If you like the project, a small donation really touches me and helps me keep going.
-
-<p align="center">
-  <a href="https://www.paypal.me/callmehayums"><img src="images/en/support.png" alt="Support the project with PayPal" width="400"></a>
-</p>

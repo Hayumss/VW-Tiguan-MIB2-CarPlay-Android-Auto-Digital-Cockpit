@@ -7,6 +7,10 @@
 <p align="center"><img src="images/quotidien.png" alt="La carte du téléphone entre les deux ronds du compteur" width="100%"></p>
 
 <p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="520"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Hayumss/VW-Tiguan-MIB2-CarPlay-Android-Auto-Digital-Cockpit/releases/download/v2.0-test/RQL-Tiguan-carte-SD-2.0-TEST.zip"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20RQL%20Tiguan%202.0%20(essai)-1F6FEB?style=for-the-badge" alt="Télécharger RQL Tiguan 2.0 (essai)"></a>
   <a href="https://discord.gg/gAr964KJsX"><img src="https://img.shields.io/badge/Discord-30363D?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
@@ -27,6 +31,18 @@
 > Avec la mauvaise version, l'affichage est mal placé.
 
 <p align="center"><sub>Images faites sur PC avec le vrai affichage de RQL, dans un compteur dessiné. La carte et les valeurs sont inventées.</sub></p>
+
+## Soutiens le projet
+
+Derrière RQL, il n'y a pas d'entreprise. **Juste une personne passionnée et sa Polo.**
+
+J'adapte RQL à d'autres voitures sur mon temps libre, et je le donne à tout le monde : **pas de pub, pas d'abonnement, rien de bloqué.**
+
+Je ne demande rien en échange. Mais si le projet te plaît, un petit don me touche vraiment et m'aide à continuer. **Chaque don compte.**
+
+<p align="center">
+  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
+</p>
 
 ## Pour quelle voiture
 
@@ -90,11 +106,3 @@ Sur ce compteur, les deux ronds restent toujours affichés. Tout est donc placé
 - [ ] Premier essai dans un Tiguan
 
 Je n'ai pas ce compteur : je roule en Polo. Tu as cette voiture et tu veux aider ? Viens sur **[Discord](https://discord.gg/gAr964KJsX)** avec ta version et une photo de ton compteur.
-
-## Soutiens le projet
-
-RQL est gratuit, sans pub, et fait par une seule personne. Si le projet te plaît, un petit don me touche vraiment et m'aide à continuer.
-
-<p align="center">
-  <a href="https://www.paypal.me/callmehayums"><img src="images/soutenir.png" alt="Soutenir le projet avec PayPal" width="400"></a>
-</p>
